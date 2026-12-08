@@ -15,4 +15,4 @@ USER nonroot:nonroot
 EXPOSE 3007
 ENTRYPOINT ["/app/server"]
 
-MAINTAINER test-error
+
